@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hardest Podcast to Podcast</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <style>
+    :root {
+      --black: #000000;
+      --white: #ffffff;
+      --red: #d40000;
+    }
+
+    body {
+      font-family: Helvetica, Arial, sans-serif;
+      background: var(--black);
+      color: var(--white);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      padding: 40px 20px 20px;
+      border-bottom: 4px solid var(--red);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+
+    .tagline {
+      margin-top: 10px;
+      color: var(--red);
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      border-left: 6px solid var(--red);
+      padding-left: 12px;
+      text-align: left;
+      margin-bottom: 20px;
+      font-size: 1.4rem;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 12px;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 10px;
+      padding: 14px 22px;
+      background: var(--white);
+      color: var(--black);
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .links a:hover {
+      background: var(--red);
+      color: var(--white);
+    }
+
+    footer {
+      padding: 30px 20px;
+      border-top: 4px solid var(--red);
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Hardest Podcast to Podcast</h1>
+    <div class="tagline">One song. One week. One band.</div>
+  </header>
+
+  <!-- Podcast -->
+  <section>
+    <h2>🎧 Listen</h2>
+    <iframe
+      src="https://open.spotify.com/show/6GJJQmMCUHyH9KvBtz8HRW"
+      height="352"
+      frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+    </iframe>
+  </section>
+
+  <!-- YouTube -->
+  <section>
+    <h2>📺 Watch</h2>
+    <iframe
+      height="450"
+      src="https://www.youtube.com/embed?listType=playlist&list=YOUR_YOUTUBE_PLAYLIST_ID"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </section>
+
+  <!-- Links -->
+  <section>
+    <h2>🔗 Follow & Support</h2>
+    <div class="links">
+      <a href="mailto:hardestpodtopod@gmail.com">Email</a>
+      <a href="https://patreon.com/YOURPATREON">Patreon</a>
+      <a href="https://instagram.com/hardestpodtopod">Instagram</a>
+      <a href="https://youtube.com/@YOURCHANNEL">YouTube</a>
+    </div>
+  </section>
+
+  <!-- Instagram -->
+  <section>
+    <h2>📸 Instagram</h2>
+    <blockquote class="instagram-media"
+      data-instgrm-permalink="https://www.instagram.com/hardestpodtopod/"
+      data-instgrm-version="14">
+    </blockquote>
+    <script async src="//www.instagram.com/embed.js"></script>
+  </section>
+
+  <footer>
+    © Hardest Podcast to Podcast
+  </footer>
+
+</body>
+</html>
